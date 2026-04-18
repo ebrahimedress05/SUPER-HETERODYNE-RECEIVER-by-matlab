@@ -142,22 +142,6 @@ The simulation provides:
 
 ---
 
-## 🛠 Requirements
-
-* MATLAB (Signal Processing Toolbox recommended)
-
----
-
-## 📷 Suggested Additions
-
-For better presentation, consider adding:
-
-* Block diagram of the system
-* Plots of each stage
-* Spectral analysis images
-
----
-
 ## 👤 Author
 
 Ebrahim sami 
