@@ -1,4 +1,4 @@
-# 📡 Superheterodyne Receiver Simulation using MATLAB
+.# 📡 Superheterodyne Receiver Simulation using MATLAB
 
 ## 📌 Description
 
